@@ -1,0 +1,3 @@
+# Website Goals 
+The Gentle Care website’s target audience is individuals and/or families of individuals over the age of 60, that require full-time or part-time caregiving services. The purpose of the website is to make information about our organization as well as the services and events we offer, available to our target audience. The website also serves the purpose of gathering feedback for improvements to the organization through client reviews.
+Content Structure (site map, content type, page templates)
