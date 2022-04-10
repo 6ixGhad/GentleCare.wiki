@@ -2,14 +2,14 @@ Content Structure (site map, content type, page templates)
 
 # Content Structure
 ### Content Type
--Sliders
--Images
--Advertisements
--Events
--Profiles
--Review/Testimonial
--TimeLine
--Map
+* Sliders
+* Images
+* Advertisements
+* Events
+* Profiles
+* Review/Testimonial
+* TimeLine
+* Map
 
 ### Site Map
 ![Site Map](https://i.imgur.com/5j0W7Tb.jpg)
