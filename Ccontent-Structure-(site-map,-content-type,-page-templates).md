@@ -8,7 +8,7 @@ Content Structure (site map, content type, page templates)
 * Events
 * Profiles
 * Review/Testimonial
-* TimeLine
+* Timeline
 * Map
 
 ### Site Map
